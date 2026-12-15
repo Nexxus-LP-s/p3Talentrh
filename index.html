@@ -888,7 +888,7 @@ h3{font-size:var(--fs-h3)}
     var data=Object.fromEntries(new FormData(form).entries());
     /* Integração: envia o lead para a planilha "P3 Talent - Leads LP" (Google Apps Script) */
     try{
-      var LEADS_ENDPOINT='https://script.google.com/macros/s/AKfycby8hFWqw7Rs-dYIeQ-qAdm1zBxXl0RMq--yHgIldXG9X2Gglw2di4ES3ug8X8lDP1DR/exec';
+      var LEADS_ENDPOINT='https://script.google.com/macros/s/AKfycbxCHdjllDjJ794Hyz7LA4nCp7FDk8XOufvbEY0GZu5EfDrq67_azE3Nmp-53dgF4CokJQ/exec';
       ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
         var v=null; try{ v=new URLSearchParams(location.search).get(k)||sessionStorage.getItem('p3_'+k); }catch(_){}
         if(v) data[k]=v;
